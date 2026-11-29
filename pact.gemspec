@@ -70,5 +70,5 @@ Gem::Specification.new do |gem|
   gem.add_development_dependency 'rubocop-rails'
   gem.add_development_dependency 'rubocop-rspec'
   gem.add_development_dependency 'standard', '>= 1.35.1'
-  gem.add_development_dependency 'webmock', '~> 3.0'
+  gem.add_development_dependency 'webmock', '~> 4.0'
 end

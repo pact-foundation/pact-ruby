@@ -17,7 +17,7 @@ jobs:
     - run: |
         gem install bundler -v 2.4
         bundle install
-    - uses: pact-foundation/pact-cli@575a793b515ad65718cfb81198b3a4634dc8f72d # main
+    - uses: pact-foundation/pact-cli@1aa6d938c0a025ae961d0d486d1b1451d67da38e # main
     - run: pact plugin install --yes https://github.com/mefellows/pact-matt-plugin/releases/tag/v0.1.1
     - name: Test
       run: bundle exec rake

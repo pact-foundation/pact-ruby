@@ -18,7 +18,7 @@ module Pact
       end
 
       def pact_hash
-        @pact_hash ||= JSON.load(pact_json, nil, { max_nesting: 50 })
+        @pact_hash ||= JSON.parse(pact_json, max_nesting: 50)
       end
 
       def pending?
